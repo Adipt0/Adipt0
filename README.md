@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi, I'm Al Nahian Adipto👋
+🎓 CSE Undergraduate
+🎮 Game Development Learner
+🤖 Exploring AI-powered applications
+💻 Software Development Enthusiast
 
-<!--
-**Adipt0/Adipt0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm passionate about building meaningful projects that tackle real-world problems, turn innovative ideas into reality, and bridge creativity with technology. I enjoy exploring software development, experimenting with emerging AI technologies, and crafting engaging interactive experiences through game development.
 
-Here are some ideas to get you started:
+🚀 What I'm Interested In
+Software Development & Application Building
+AI-powered projects and intelligent systems
+Game Development and interactive experiences
+Learning new technologies through hands-on projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Currently Working With
+C++, Java & Python
+APIs and AI tools
+Git & GitHub
+
+🎯 My Goal
+Continuously expand my knowledge, refine my development skills, and build meaningful projects that transform creative ideas into practical solutions with real-world impact.
